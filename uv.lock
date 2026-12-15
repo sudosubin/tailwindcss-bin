@@ -800,7 +800,7 @@ source = { editable = "packages/tailwindcss-bin-tailwindcss-motion" }
 
 [[package]]
 name = "tailwindcss-bin-tw-animate-css"
-version = "1.4.0"
+version = "1.5.0"
 source = { editable = "packages/tailwindcss-bin-tw-animate-css" }
 
 [[package]]
