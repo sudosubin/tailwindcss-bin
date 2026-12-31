@@ -110,7 +110,7 @@ commands = [
     "test",
     "--no-emit-project",
     "--output-file",
-    ".tox/test-requirements.txt"
+    ".tox/test-requirements.txt",
   ],
   [
     "uv",
