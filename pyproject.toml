@@ -3,8 +3,8 @@ dev = [ { include-group = "test" }, { include-group = "maintenance" } ]
 test = [ { include-group = "build" }, "pytest==9.2" ]
 audit = [ "twine==7" ]
 build = [ "auditwheel==6.8.2", "hatch-npm-vendor==0.1", "hatchling==1.33", "packaging==26.4" ]
-maintenance = [ "prek==0.6.1" ]
-tox = [ "tox==4.69.1", "tox-uv==1.39.3" ]
+maintenance = [ "prek==0.6.2" ]
+tox = [ "tox==4.71.1", "tox-uv==1.40.1" ]
 
 [tool.uv]
 package = false
